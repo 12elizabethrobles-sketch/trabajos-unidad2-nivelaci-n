@@ -1,0 +1,92 @@
+p{
+color: blue;
+font-size: 16px;
+}
+h1 {
+    color: aliceblue;
+    font-size: 30px;
+}
+h2{
+    color: brown;
+    font-size: 25px;
+
+}
+h3{
+   color: beige;
+   font-size: 25px;
+
+}
+h4{
+color: aquamarine;
+font-size: 22px;
+}
+h5{
+color: black;
+font-size: 16px;
+
+}
+h6{
+color: aquamarine;
+font-size: 16px;
+}
+ol{
+
+    color: bisque;
+    font-size: 30px;
+}
+ul{
+color: aquamarine;
+font-size: 10px;
+}
+li{
+color: antiquewhite;
+font-size: 10px;
+}
+div{
+color: azure;
+ font-size: 40px;
+}
+span{
+color: azure;
+font-size: 30px;
+}
+image{
+color: bisque;
+font-size: 40px;
+}
+a{
+color: blueviolet;
+font-size: 40px;
+}
+main{
+color: brown;
+font-size: 50px;
+}
+article{
+color: burlywood;
+font-size: 60px;
+}
+section{
+color: cadetblue;
+font-size: 50px;
+}
+footer{
+color: chartreuse;
+font-family: 80px;
+}
+header{
+color: cornflowerblue;
+font-size: 40px;
+}
+nav{
+color: darkolivegreen;
+font-size: 20px;
+}
+strong{
+color: darkred;
+font-size:10px;
+}
+em{
+color: fuchsia;
+font-size: 40px;
+}
